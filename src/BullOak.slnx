@@ -1,0 +1,51 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Debug.Integration" />
+    <BuildType Name="Release" />
+    <BuildType Name="Release.Integration" />
+  </Configurations>
+  <Folder Name="/Application/">
+    <Project Path="BullOak.Repositories/BullOak.Repositories.csproj">
+      <BuildType Solution="Debug.Integration|*" Project="Debug" />
+      <BuildType Solution="Release.Integration|*" Project="Release" />
+    </Project>
+  </Folder>
+  <Folder Name="/Application/Application.Test/">
+    <Project Path="BullOak.Repositories.Test.Acceptance/BullOak.Repositories.Test.Acceptance.csproj">
+      <BuildType Solution="Debug.Integration|*" Project="Debug" />
+      <BuildType Solution="Release.Integration|*" Project="Release" />
+    </Project>
+    <Project Path="BullOak.Repositories.Test.Unit.UpconverterContainer/BullOak.Repositories.Test.Unit.UpconverterContainer.csproj">
+      <BuildType Solution="Debug.Integration|*" Project="Debug" />
+      <BuildType Solution="Release.Integration|*" Project="Release" />
+    </Project>
+    <Project Path="BullOak.Repositories.Test.Unit/BullOak.Repositories.Test.Unit.csproj">
+      <BuildType Solution="Debug.Integration|*" Project="Debug" />
+      <BuildType Solution="Release.Integration|*" Project="Release" />
+    </Project>
+  </Folder>
+  <Folder Name="/BuildsScripts/">
+    <File Path="../appveyor.yml" />
+    <File Path="../build.ps1" />
+  </Folder>
+  <Folder Name="/EndToEndTests/">
+    <Project Path="BullOak.Test.Benchmark/BullOak.Test.Benchmark.csproj">
+      <BuildType Solution="Debug.Integration|*" Project="Debug" />
+      <BuildType Solution="Release.Integration|*" Project="Release" />
+    </Project>
+    <Project Path="BullOak.Test.EndToEnd/BullOak.Test.EndToEnd.csproj">
+      <BuildType Solution="Debug.Integration|*" Project="Debug" />
+      <BuildType Solution="Release.Integration|*" Project="Release" />
+    </Project>
+  </Folder>
+  <Folder Name="/Solution Items/" />
+  <Folder Name="/Solution Items/GithubActions/">
+    <File Path="../.github/workflows/build-on-push.yml" />
+    <File Path="../.github/workflows/build-pr.yml" />
+    <File Path="../.github/workflows/build-version-tag.yml" />
+  </Folder>
+  <Properties Name="Performance">
+    <Property Name="HasPerformanceSessions" Value="true" />
+  </Properties>
+</Solution>
