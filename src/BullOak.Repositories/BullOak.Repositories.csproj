@@ -13,7 +13,7 @@
 
   <PropertyGroup>
     <PackageId>BullOak.Repositories</PackageId>
-    <Description>A base repostitory implementation to be used in message-drive, CQRS-based architectures</Description>
+    <Description>A base repostitory implementation to be used in message-driven, CQRS-based architectures</Description>
     <Authors>Savvas Kleanthous</Authors>
     <Company>BullOak</Company>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
