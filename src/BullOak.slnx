@@ -39,7 +39,9 @@
       <BuildType Solution="Release.Integration|*" Project="Release" />
     </Project>
   </Folder>
-  <Folder Name="/Solution Items/" />
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
   <Folder Name="/Solution Items/GithubActions/">
     <File Path="../.github/workflows/build-on-push.yml" />
     <File Path="../.github/workflows/build-pr.yml" />
